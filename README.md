@@ -104,7 +104,7 @@ The ESP32 microcontroller collects real-time data from:
 ---
 
 ## 👨‍💻 Team Members
-- **Thabesvara (Thabesh)** – YOLOv5 Bee Classification, Flask Integration 
+- **Thabesvara A** – YOLOv5 Bee Classification, Flask Integration 
 - **Kumaravel M J** – Sensor Data & ESP32 Integration 
 - **Mukunth Kumar** – Hardware Assembly & Testing 
 - **Santha Kumar** – System Design & Support
